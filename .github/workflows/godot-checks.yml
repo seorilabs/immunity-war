@@ -22,7 +22,7 @@ jobs:
     with:
       godot_version: "4.7.2"
       with_export_templates: true
-      runs_on: seorilabs-rpi-arm64
+      runs_on: ${{ github.event.repository.private && 'seorilabs-x64' || 'ubuntu-latest' }}
       project_dir: godot
       check_command: |
         node scripts/check_platform_sdk.mjs
