@@ -6,11 +6,12 @@ config_version=5
 [application]
 
 config/name="면역 전쟁"
-run/main_scene="res://scenes/main.tscn"
+run/main_scene="res://studio_startup.tscn"
 config/features=PackedStringArray("4.7", "Mobile")
-boot_splash/bg_color=Color(0.0156863, 0.0627451, 0.0588235, 1)
+boot_splash/bg_color=Color(0.00784314, 0.0431373, 0.0862745, 1)
 config/icon="res://icon.svg"
 config/quit_on_go_back=false
+boot_splash/show_image=false
 
 [autoload]
 
@@ -38,3 +39,4 @@ renderer/rendering_method="mobile"
 renderer/rendering_method.mobile="mobile"
 renderer/rendering_method.web="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.00784314, 0.0431373, 0.0862745, 1)
